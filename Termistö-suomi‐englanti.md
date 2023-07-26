@@ -7,7 +7,7 @@ Jos joku tarvitsemasi termi puuttuu, älä emmi lisätä sitä!
 Jos termille on monta englannin kielistä vaihtoehtoa, käytetään lihavoitua vaihtoehtoa.
 Koha-yhteisössä on toimijoita monista eri englannin kielen kielialueista, ja joskus samoista asioista puhutaan eri termein.
 
-|Suomeksi|In English |Kuvaus/Description  |
+|Suomeksi|In English|Kuvaus|
 ---|---|---
 |**A**|
 | aineistotyyppi | material type | Niteen fyysinen olemus, esim. kirja, nuotti, DVD ym. |
