@@ -35,6 +35,7 @@ Koha-yhteisössä on toimijoita monista eri englannin kielen kielialueista, ja j
 | katkaisusääntö | splitting rule | Lukitusjärjestelmistä löytyvät luokituksen katkaisusäännöt |
 | kaukolaina | interlibrary loan (ILL) | Laina, joka tehdään oman kirjastokimpan ulkopuolelle. |
 | kausijulkaisu | serial | Tekstiaineistot, joilla on jaksollinen julkaisumalli, esim. aikakauslehdet, sanomalehdet, vuosikirjat. Oikea termi: jatkuvat julkaisut (suom. MARC21-formaatin mukaisesti) |
+| kaukolainayhteys | ILL backend, Inter library loan backend | Kohan kaukolaina-moduulin käyttämään yhteyspalvelimeen määritetyt muut järjestelmät, joihin voi tehdä kaukolainapyyntöjä. |
 | kellutus | floating | Aineisto jää siihen kirjastoon, mihin se palautetaan, vaikka kotikirjasto olisikin toinen kirjasto |
 | kiireetön varaus | non priority hold | Varaustyyppi, joka on käytettävissä vain virkailijaliittymässä. Kiireettömäksi merkitty varaus ei estä nykyisten lainojen uusimista. |
 | kiertokokoelma | rotating collection | Kokoelma, joka määritetään kiertämään eri kirjastoissa tietyllä syklillä. |
