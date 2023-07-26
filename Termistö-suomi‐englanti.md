@@ -1,5 +1,3 @@
-# Termistö suomi-englanti
-
 Tämä sivu on tarkoitettu kaikille Kohaa suomentaville.
 
 Sivun tarkoitus on yhdenmukaistaa termit, jotta käännöksissä käytettäisiin samasta toiminnosta aina samaa termiä.
