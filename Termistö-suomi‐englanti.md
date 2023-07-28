@@ -91,6 +91,7 @@ Koha-yhteisössä on toimijoita monista eri englannin kielen kielialueista, ja j
 | sanasto | dictionary | Raportteihin liittyvä termistö |
 | siirtolaina | rotating collections | Nide/niteet, jotka on siirretty kotikirjastosta vastaanottavaan kirjastoon tietyksi ajaksi. Järjestelmä näyttää niteiden kuuluvan siirtokokoelmaan ja kotikirjastona näkyy vastaanottava kirjasto |
 | sisällönhallintajärjestelmä | content management system (CMS) | ks. julkaisujärjestelmä |
+| solmu|node||
 |**T**|
 | taattava | guarentee | Lapsiasiakas tai muusta syystä huollettava asiakas |
 | tarjottu rahamäärä | tendered | Summa, jonka asiakas tarjoaa maksua maksaessa. Summan perusteella Koha laskee vaihtorahan. |
