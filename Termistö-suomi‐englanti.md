@@ -67,6 +67,7 @@ Koha-yhteisössä on toimijoita monista eri englannin kielen kielialueista, ja j
 | myyntipiste | point of sale | Kohan moduuli, jota voi käyttää kassakoneena |
 |**N**|
 | nide | item | Kirjastojärjestelmän fyysinen teoskappale, kuten kirja, DVD tai CD-äänilevy. Voi olla myös elektronista aineistoa, jos toimittajalta ostetaan e-aineistoa kuten tavallista painettua aineistoa |
+|nidepaketti|bundle|Nide, joka koostuu useammasta eri tietueen nimekkeistä. Esim. yllätyskassi, jossa on tiettyyn aiheeseen liittyviä teoksia.|
 | nidetyyppi| item type | Niteen fyysinen olemus, esim. kirja, nuotti, DVD ym. |
 | nidevaraus | hold on specific item, item-level hold | Tiettyyn teoskappaleeseen kohdistuva varaus |
 | nimeke | biblio | ks. nimeketietue |
