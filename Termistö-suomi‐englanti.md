@@ -75,6 +75,7 @@ Koha-yhteisössä on toimijoita monista eri englannin kielen kielialueista, ja j
 | nimekevaraus | hold, biblio-level hold | Ks. _Varaus_. Vertaa _Nidevaraus_, joka kohdistuu nimekkeen yksilöityyn niteeseen. |
 | niteen tiedot | item details | Niteen tarkemmat tiedot |
 | noutoilmoitus | pick up notice,  | Asiakkaalle lähetetty viesti, jossa ilmoitetaan varauksen olevan kirjastossa noudettavissa |
+| noutomuistutus | holds reminder | Ajastettu ajo, joka voidaan määrittää lähettämään asiakkaille muistutus noutamattomasta varauksesta ennen viimeistä noutopäivää. |
 |**O**|
 | oikaisu | adjustment | Tilauksen hintojen tasaus/säätö/korjaus/pyöristys |
 | osakohde | component part | Nimekkeeseen (emotietueeseen) liittyvät osat, esim. musiikkiäänitteen kappaleet, kokoomateoksen artikkelit ym. |
