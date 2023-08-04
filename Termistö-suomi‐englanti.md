@@ -79,6 +79,7 @@ Koha-yhteisössä on toimijoita monista eri englannin kielen kielialueista, ja j
 |**O**|
 | oikaisu | adjustment | Tilauksen hintojen tasaus/säätö/korjaus/pyöristys |
 | osakohde | component part | Nimekkeeseen (emotietueeseen) liittyvät osat, esim. musiikkiäänitteen kappaleet, kokoomateoksen artikkelit ym. |
+| osakohteet | analytics | Nimekkeeseen (emotietueeseen) liittyvät osat, esim. musiikkiäänitteen kappaleet, kokoomateoksen artikkelit ym. |
 |**P**|
 | paikallinen varausryhmä | local hold group | Kirjastoryhmä, jonka sisällä voi tehdä varauksia |
 | palautusilmoitukset | claim(s) | Kohan toiminnallisuus, jossa asiakas voi (verkkokirjaston kautta) ilmoittaa palauttaneensa lainan. Ilmoitukset näkyvät asiakkaan tiedoissa palautusilmoitukset-välilehdellä, jossa virkailija voi käsitellä ne. Palautetuiksi ilmoitetuista niteistä tulee palautustilanteessa ilmoitus. |
