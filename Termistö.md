@@ -48,7 +48,7 @@ Koha-yhteisössä on toimijoita monista eri englannin kielen kielialueista, ja j
 | kurssivaranto | course reserve | Toiminto, johon voi määrittää kursseja, niille mm. opettajan ja mitä teoksia kurssiin liittyy |
 | kuvailu | cataloging | Kun termi liittyy kuvailu osioon Kohassa |
 | kuvailupohja | framework | Esim. MARC bibliographic framework / MARC-kuvailupohja |
-| kuvailutietojen virheet | catalog concerns | Kohan toiminto, jolla virkailijat (ja asiakkaat) voivat ilmoittaa kuvailutiedoissa olevista virheistä |
+| kuvailutietojen virheet / kuvailutietojen virheilmoitukset | catalog concerns | Kohan toiminto, jolla virkailijat (ja asiakkaat) voivat ilmoittaa kuvailutiedoissa olevista virheistä |
 | kytkös, kytkeminen | mapping | tietojen kytkeminen, "mäppääminen" toisiinsa, esim marc-tietojen kytkeminen tietokannan tauluihin |
 | käsittelijä | manager | Kaukolainapyynnön käsittelevä henkilö/käyttäjätunnus |
 |**L**|
