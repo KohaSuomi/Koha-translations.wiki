@@ -10,7 +10,7 @@ Koha-yhteisössä on toimijoita monista eri englannin kielen kielialueista, ja j
 |Suomeksi|In English|Kuvaus|
 ---|---|---
 |**A**|
-| aineistotyyppi | material type | Niteen fyysinen olemus, esim. kirja, nuotti, DVD ym. |
+| aineistotyyppi | material type, record-level itemtype | Niteen fyysinen olemus, esim. kirja, nuotti, DVD ym. |
 | alitili | child fund / sub fund | Hankinta-osiossa tili, jolle on jyvitetty osa toisesta tiistä. |
 | asiakastyyppi | patron category | Asiakkaan tyyppi, esim. iän mukaan (lapsi) tai muun tarpeen mukaan (esim. yhteisöasiakas) |
 | auktorisoitu arvo | authorised/authorized value | Määrämuotoisia arvoja, joita voi käyttää mm. niteiden, asiakkaiden ja tietueiden yhteydessä |
