@@ -22,6 +22,7 @@ Koha-yhteisössä on toimijoita monista eri englannin kielen kielialueista, ja j
 |**E**|
 | emojulkaisu | host item | |
 | ennakkohankinta | advance acquisition/order | ks. uutuushankinta. Kuitenkin hankintaa aineistosta, jota ei vielä ole julkaistu. |
+| evästevalintani | My cookieconsents | Toiminto, jossa näkee omat evästeasetusvalinnat |
 |**H**|
 | hankinnan käsittelypäivä  | date accessioned | Päivämäärä, jolloin hankintatieto on lisätty järjestelmään. Lisäksi tieto päivittyy, kun nide/tilaus vastaanotetaan. |
 | hyllypaikka  | shelving location / location | Niteiden sijaintipaikka, vastaa kutakuinkin samaa kuin Osasto muissa kirjastojärjestelmissä |
