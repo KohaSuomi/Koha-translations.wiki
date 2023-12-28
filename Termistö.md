@@ -22,6 +22,7 @@ Koha-yhteisössä on toimijoita monista eri englannin kielen kielialueista, ja j
 |**E**|
 | emojulkaisu | host item | |
 | ennakkohankinta | advance acquisition/order | ks. uutuushankinta. Kuitenkin hankintaa aineistosta, jota ei vielä ole julkaistu. |
+| ennakkovaraus | bookings | Toiminto, jossa yksittäisen niteen pystyy määrittämään ennakkovarattavaksi, jolloin asiakkaat voivat tehdä siihen ennakkovarauksen, jolloin nide on hänelle saatavana tiettynä päivämäärävälinä. |
 | evästevalintani | My cookieconsents | Toiminto, jossa näkee omat evästeasetusvalinnat |
 |**H**|
 | hankinnan käsittelypäivä  | date accessioned | Päivämäärä, jolloin hankintatieto on lisätty järjestelmään. Lisäksi tieto päivittyy, kun nide/tilaus vastaanotetaan. |
@@ -52,6 +53,7 @@ Koha-yhteisössä on toimijoita monista eri englannin kielen kielialueista, ja j
 | kuvailutietojen virheet / kuvailutietojen virheilmoitukset | catalog concerns | Kohan toiminto, jolla virkailijat (ja asiakkaat) voivat ilmoittaa kuvailutiedoissa olevista virheistä |
 | kytkös, kytkeminen | mapping | tietojen kytkeminen, "mäppääminen" toisiinsa, esim marc-tietojen kytkeminen tietokannan tauluihin |
 | käsittelijä | manager | Kaukolainapyynnön käsittelevä henkilö/käyttäjätunnus |
+| käsittelyerät | preservation, train | Toiminto, jossa voi lisätä niteitä käsittelyeriin, jotka menevät esim. sidottavaksi/korjattavaksi/digitoitavaksi. Käsittelyerän niteille saa lisättyä määritetyn notforloan-tilan kaikille kerralla. |
 |**L**|
 |lainaus ja palautus | circulation| Kun termi liittyy lainauksen ja palautuksen osioon Kohassa |
 | lainahuomautus | checkout note | Kohan ominaisuus, jossa asiakas voi lisätä Kohan verkkokirjastossa huomautuksen lainassa olevalle niteelle. Esim. "Tämä on kadonnut" tai "Liite puuttuu". Näistä tulee virkailijoille ilmoitus Lainahuomautukset-osioon ja he voivat käsitellä ne tarpeen mukaan. |
