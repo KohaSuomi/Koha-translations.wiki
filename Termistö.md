@@ -87,6 +87,7 @@ Koha-yhteisössä on toimijoita monista eri englannin kielen kielialueista, ja j
 |**P**|
 | paikallinen varausryhmä | local hold group | Kirjastoryhmä, jonka sisällä voi tehdä varauksia |
 | palautusilmoitukset | claim(s) | Kohan toiminnallisuus, jossa asiakas voi (verkkokirjaston kautta) ilmoittaa palauttaneensa lainan. Ilmoitukset näkyvät asiakkaan tiedoissa palautusilmoitukset-välilehdellä, jossa virkailija voi käsitellä ne. Palautetuiksi ilmoitetuista niteistä tulee palautustilanteessa ilmoitus. |
+| palautuspyyntö | recall | Toiminto, jolla voidaan pyytää lainassa oleva nide aiemmin takaisin asiakkaalta ja varata se toiselle asiakkaalle. |
 | pohjakassa | float | Point of Sale -toiminnallisuudessa kassan pohjakassa |
 |**R**|
 | rahayksikkö | currency | Hankinnassa valittavat rahayksiköt |
