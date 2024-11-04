@@ -5,6 +5,9 @@ Alkuperäinen teksti | Yhteisön käännös | Koha-Suomen käännös | Selite | 
 primary phone | puhelinnumero / ensisijainen puhelin | lankapuhelin | kentän nimi on tietokannassa phone | staff-prog
 other phone | muu puhelin | matkapuhelin | kentän nimi on tietokannassa mobile | staff-prog
 patron is not notified | Asiakasta ei ole huomautettu | Ilmoitus: kirje | ilmoitus tulee varauksen popparissa, kun asiakkaalla ei ole valittuna viestiasetuksia. Hälle lähtee silloin kirje. | staff-prog
+Showing only records with available items | Näytetään vain saatavilla olevat tietueet | Näytetään vain niteet, jotka eivät ole lainassa | [Tiketti 37](https://github.com/KohaSuomi/Koha-translations/issues/37) | staff-prog
+Limit to records with available items | Rajoita tietueisiin, joissa on niteitä saatavana | Rajoita vain niteisiin, jotka eivät ole lainassa | [Tiketti 37](https://github.com/KohaSuomi/Koha-translations/issues/37) | staff-prog
+
 
 ## Ruotsinkieliset muutokset ja omat käännökset
 
