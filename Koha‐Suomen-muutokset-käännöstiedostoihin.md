@@ -1,5 +1,7 @@
 Koha-Suomella on omat versiot käännöstiedostoista, koska kaikkia ominaisuuksia ei ole yhteisön versiossa. Lisäksi osassa termeistä on haluttu poiketa yhteisön käännöksistä, eikä ns. pakottaa niitä muille suomenkielisiä käännöksiä käyttäville käyttöön.
 
+## Suomenkieliset muutokset
+
 Alkuperäinen teksti | Yhteisön käännös | Koha-Suomen käännös | Selite | Tiedosto
 --- | --- | --- | --- | ---
 primary phone | puhelinnumero / ensisijainen puhelin | lankapuhelin | kentän nimi on tietokannassa phone | staff-prog
@@ -7,6 +9,7 @@ other phone | muu puhelin | matkapuhelin | kentän nimi on tietokannassa mobile 
 patron is not notified | Asiakasta ei ole huomautettu | Ilmoitus: kirje | ilmoitus tulee varauksen popparissa, kun asiakkaalla ei ole valittuna viestiasetuksia. Hälle lähtee silloin kirje. | staff-prog
 Showing only records with available items | Näytetään vain saatavilla olevat tietueet | Näytetään vain niteet, jotka eivät ole lainassa | [Tiketti 37](https://github.com/KohaSuomi/Koha-translations/issues/37) | staff-prog
 Limit to records with available items | Rajoita tietueisiin, joissa on niteitä saatavana | Rajoita vain niteisiin, jotka eivät ole lainassa | [Tiketti 37](https://github.com/KohaSuomi/Koha-translations/issues/37) | staff-prog
+Item not checked in: please see circulation staff for assistance | Nidettä ei palautettu: ole hyvä ja ota yhteyttä kirjaston henkilökuntaan | Palautettu nide ei ollut lainassa | Käännös hämmentää käyttäjiä ja he luulevat, ettei nidettä palautettu ollenkaan. [Tiketti 60](https://github.com/KohaSuomi/Koha-translations/issues/60) | opac-bootstrap
 
 
 ## Ruotsinkieliset muutokset ja omat käännökset
@@ -27,6 +30,7 @@ Item waiting at ```<strong>%s</strong>``` since %s | Exemplaret är ```<strong>u
 Holds to pull reported on %s | Plocklista för reservationer lagda mellan %s och %s | Reservationer att plocka %s | Virheelinen käännös | staff-prog
 text means that the item can be found in a library that belongs to the same hold pickup location group as the hold's pickup library.|| betyder att exemplaret finns i ett bibliotek som hör till samma plockgrupp som hämtbiblioteket. || staff-prog
 color means that the item can be found in the hold pickup library. ||färg betyder att exemplaret finns i det bibliotek där reservationen hämtas. ||staff-prog
+Item not checked in: please see circulation staff for assistance | Exemplaret går ej att återlämna, kontakta personal för hjälp | Det återlämnade exemplaret var inte utlånat | Käännös hämmentää käyttäjiä ja he luulevat, ettei nidettä palautettu ollenkaan. [Tiketti 60](https://github.com/KohaSuomi/Koha-translations/issues/60) | opac-bootstrap
 
 
 
