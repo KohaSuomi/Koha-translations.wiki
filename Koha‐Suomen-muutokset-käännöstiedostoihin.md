@@ -31,6 +31,7 @@ Holds to pull reported on %s | Plocklista för reservationer lagda mellan %s och
 text means that the item can be found in a library that belongs to the same hold pickup location group as the hold's pickup library.|| betyder att exemplaret finns i ett bibliotek som hör till samma plockgrupp som hämtbiblioteket. || staff-prog
 color means that the item can be found in the hold pickup library. ||färg betyder att exemplaret finns i det bibliotek där reservationen hämtas. ||staff-prog
 Item not checked in: please see circulation staff for assistance | Exemplaret går ej att återlämna, kontakta personal för hjälp | Det återlämnade exemplaret var inte utlånat | Käännös hämmentää käyttäjiä ja he luulevat, ettei nidettä palautettu ollenkaan. [Tiketti 60](https://github.com/KohaSuomi/Koha-translations/issues/60) | opac-bootstrap
+Login: | Inloggning: | Bibliotekskort: | [Tiketti 50](https://github.com/KohaSuomi/Koha-translations/issues/50) | opac-bootstrap
 
 
 
