@@ -32,6 +32,7 @@ text means that the item can be found in a library that belongs to the same hold
 color means that the item can be found in the hold pickup library. ||färg betyder att exemplaret finns i det bibliotek där reservationen hämtas. ||staff-prog
 Item not checked in: please see circulation staff for assistance | Exemplaret går ej att återlämna, kontakta personal för hjälp | Det återlämnade exemplaret var inte utlånat | Käännös hämmentää käyttäjiä ja he luulevat, ettei nidettä palautettu ollenkaan. [Tiketti 60](https://github.com/KohaSuomi/Koha-translations/issues/60) | opac-bootstrap
 Login: | Inloggning: | Bibliotekskort: | [Tiketti 50](https://github.com/KohaSuomi/Koha-translations/issues/50) | opac-bootstrap
+Check out | Låna ut (tai aiempi, koska tätä ei ollut Weblatessa) | Låna | [Tiketti 57](https://github.com/KohaSuomi/Koha-translations/issues/57)| opac-bootstrap
 
 
 
