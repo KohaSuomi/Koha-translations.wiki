@@ -10,6 +10,7 @@ patron is not notified | Asiakasta ei ole huomautettu | Ilmoitus: kirje | ilmoit
 Showing only records with available items | Näytetään vain saatavilla olevat tietueet | Näytetään vain niteet, jotka eivät ole lainassa | [Tiketti 37](https://github.com/KohaSuomi/Koha-translations/issues/37) | staff-prog
 Limit to records with available items | Rajoita tietueisiin, joissa on niteitä saatavana | Rajoita vain niteisiin, jotka eivät ole lainassa | [Tiketti 37](https://github.com/KohaSuomi/Koha-translations/issues/37) | staff-prog
 Item not checked in: please see circulation staff for assistance | Nidettä ei palautettu: ole hyvä ja ota yhteyttä kirjaston henkilökuntaan | Palautettu nide ei ollut lainassa | Käännös hämmentää käyttäjiä ja he luulevat, ettei nidettä palautettu ollenkaan. [Tiketti 60](https://github.com/KohaSuomi/Koha-translations/issues/60) | opac-bootstrap
+%s unavailable: | %s ei saatavilla: | %s tarkista saatavuus | [Tiketti 58](https://github.com/KohaSuomi/Koha-translations/issues/58) | staff-prog
 
 
 ## Ruotsinkieliset muutokset ja omat käännökset
