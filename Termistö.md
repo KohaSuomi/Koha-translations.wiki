@@ -22,7 +22,7 @@ Koha-yhteisössä on toimijoita monista eri englannin kielen kielialueista, ja j
 |**E**|
 | emojulkaisu | host item | |
 | ennakkohankinta | advance acquisition/order | ks. uutuushankinta. Kuitenkin hankintaa aineistosta, jota ei vielä ole julkaistu. |
-| ennakkovaraus | bookings | Toiminto, jossa yksittäisen niteen pystyy määrittämään ennakkovarattavaksi, jolloin asiakkaat voivat tehdä siihen ennakkovarauksen, jolloin nide on hänelle saatavana tiettynä päivämäärävälinä. |
+| käyttövaraus | bookings | Toiminto, jossa yksittäisen niteen pystyy määrittämään käyttövarattavaksi, jolloin asiakkaat voivat tehdä siihen käyttövarauksen, jolloin nide on hänelle saatavana tiettynä päivämäärävälinä. Esim. nukketeatteritarpeisto tai oppimateriaali. |
 | evästevalintani | My cookieconsents | Toiminto, jossa näkee omat evästeasetusvalinnat |
 |**H**|
 | hankinnan käsittelypäivä  | date accessioned | Päivämäärä, jolloin hankintatieto on lisätty järjestelmään. Lisäksi tieto päivittyy, kun nide/tilaus vastaanotetaan. |
