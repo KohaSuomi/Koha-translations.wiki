@@ -17,8 +17,8 @@ Item not checked in: please see circulation staff for assistance | Nidettä ei p
 
 Alkuperäinen teksti | Yhteisön käännös | Koha-Suomen käännös | Selite | Tiedosto
 --- | --- | --- | --- | ---
-primary phone ||||
-other phone ||||
+primary phone ||Fast telefon||
+other phone ||Mobiltelefon||
 Due | Återmänas | Förfallodag | - | opac-bootstrap
 Username | Användarnamn | Bibliotekskort | - | opac-bootstrap
 Password | Lösenord | Pinkod | - | opac-bootstrap
