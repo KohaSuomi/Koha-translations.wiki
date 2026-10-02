@@ -27,7 +27,7 @@ Show your checkouts | Visa din utlån | Dina lån | - | opac-bootstrap
 Call number | Hyllsignatur | Hyllplats | - | opac-bootstrap
 Showing only records with available items | Visa endast poster med tillgängliga exemplar | Visa endast de exemplar som inte är utlånade | - | staff-prog
 Limit to records with available items | Visa bara tillgängliga exemplar | Begränsa till de exemplar som inte är utlånade | - | staff-prog
-Only items currently available:|Endast tillgängliga exemplar:|Endast de exemplar som inte är utlånade:|Tiketti 90
+Only items currently available:|Endast tillgängliga exemplar:|Endast de exemplar som inte är utlånade:|[Tiketti 90](https://github.com/KohaSuomi/Koha-translations/issues/90)|staff-prog
 Item being transferred to ```<strong>%s</strong>``` | Exemplaret ```<strong>väntar</strong>``` | Exemplaret är under transport till ```<strong>%s</strong>``` | Virheellinen käännös | messages-js
 Item waiting at ```<strong>%s</strong>``` since %s | Exemplaret är ```<strong>under transport</strong>``` från %s sedan %s | Exemplaret väntar på avhämtningen från ```<strong>%s </strong>``` sedan %s | Virheellinen käännös | messages-js
 Holds to pull reported on %s | Plocklista för reservationer lagda mellan %s och %s | Reservationer att plocka %s | Virheelinen käännös | staff-prog
